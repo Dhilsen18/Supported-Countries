@@ -1,0 +1,34 @@
+{
+  "TOOLBAR": {
+    "TITLE": "Supported Countries",
+    "ARIA": "Application toolbar",
+    "LANGUAGE": "Language"
+  },
+  "LANGUAGE": {
+    "EN": "English",
+    "ES": "Spanish"
+  },
+  "FOOTER": {
+    "ARIA": "Application footer",
+    "COPYRIGHT": "Copyright © 2024 HATCHSQUARE Technologies LLC, All rights reserved.",
+    "DEVELOPED": "Developed by {{developer}}"
+  },
+  "APP": {
+    "SHELL_ARIA": "Supported countries application",
+    "MAIN_ARIA": "Supported countries content"
+  },
+  "SUPPORTED_COUNTRIES": {
+    "SECTION_ARIA": "Supported countries list",
+    "GRID_ARIA": "Supported countries cards",
+    "CARD_ARIA": "Country card",
+    "LOADING_STATUS": "Loading supported countries",
+    "LOADING": "Loading supported countries...",
+    "ERROR_401": "Unauthorized (401): invalid or missing API key. Set a real key in src/environments/environment.development.ts (calendarificApiKey).",
+    "ERROR_GENERIC": "Unable to load countries. Check your network and API configuration.",
+    "LABEL_ISO": "ISO-3166",
+    "LABEL_TOTAL_HOLIDAYS": "Total Holidays",
+    "LABEL_SUPPORTED_LANGUAGES": "Supported Languages",
+    "LABEL_UUID": "UUID",
+    "LABEL_FLAG_UNICODE": "Flag Unicode"
+  }
+}

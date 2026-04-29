@@ -1,59 +1,59 @@
-# Open3
+# Supported Countries - Calendarific Viewer
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.8.
+Angular web application built with TypeScript and Angular Material to display supported countries from the Calendarific API.
 
-## Development server
+## Features
 
-To start a local development server, run:
+- Top toolbar with title: `Supported Countries`.
+- Country cards showing:
+  - Country name
+  - ISO-3166
+  - Total holidays
+  - Supported languages
+  - UUID
+  - Flag unicode
+- Footer with legal information and developer data.
+- **i18n** with `@ngx-translate/core` + `@ngx-translate/http-loader`: JSON bundles in `public/assets/i18n/` (`en`, `es`) and a language toggle in the toolbar (default **English**, matching the assignment UI language).
+- Accessibility support with ARIA attributes and semantic roles.
+- Layered architecture with domain-driven organization:
+  - `public` subdomain for generic UI elements.
+  - `holidays` subdomain for supported countries use case.
 
-```bash
-ng serve
-```
+## Tech Stack
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+- Angular 21
+- TypeScript
+- Angular Material
+- HttpClient for REST API communication
+- ngx-translate for UI strings
 
-## Code scaffolding
+## Environment Configuration
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Configure your API key in:
 
-```bash
-ng generate component component-name
-```
+- `src/environments/environment.ts`
+- `src/environments/environment.development.ts`
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Required values:
 
-```bash
-ng generate --help
-```
+- `calendarificBaseUrl`: `https://calendarific.com/api/v2`
+- `calendarificApiKey`: your Calendarific API key
 
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
+## Run
 
 ```bash
-ng e2e
+npm install
+npm run start
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+## Build
 
-## Additional Resources
+```bash
+npm run build
+```
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## Author
+
+- Code: 00000000
+- Name: Dilsen
+- Last Name: Student

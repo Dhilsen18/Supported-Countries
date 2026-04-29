@@ -1,0 +1,34 @@
+{
+  "TOOLBAR": {
+    "TITLE": "Países admitidos",
+    "ARIA": "Barra de herramientas de la aplicación",
+    "LANGUAGE": "Idioma"
+  },
+  "LANGUAGE": {
+    "EN": "Inglés",
+    "ES": "Español"
+  },
+  "FOOTER": {
+    "ARIA": "Pie de página de la aplicación",
+    "COPYRIGHT": "Copyright © 2024 HATCHSQUARE Technologies LLC, Todos los derechos reservados.",
+    "DEVELOPED": "Desarrollado por {{developer}}"
+  },
+  "APP": {
+    "SHELL_ARIA": "Aplicación de países admitidos",
+    "MAIN_ARIA": "Contenido de países admitidos"
+  },
+  "SUPPORTED_COUNTRIES": {
+    "SECTION_ARIA": "Lista de países admitidos",
+    "GRID_ARIA": "Tarjetas de países admitidos",
+    "CARD_ARIA": "Tarjeta de país",
+    "LOADING_STATUS": "Cargando países admitidos",
+    "LOADING": "Cargando países admitidos...",
+    "ERROR_401": "No autorizado (401): clave API inválida o ausente. Configura una clave válida en src/environments/environment.development.ts (calendarificApiKey).",
+    "ERROR_GENERIC": "No se pudieron cargar los países. Revisa tu red y la configuración de la API.",
+    "LABEL_ISO": "ISO-3166",
+    "LABEL_TOTAL_HOLIDAYS": "Total de festivos",
+    "LABEL_SUPPORTED_LANGUAGES": "Idiomas admitidos",
+    "LABEL_UUID": "UUID",
+    "LABEL_FLAG_UNICODE": "Bandera (Unicode)"
+  }
+}

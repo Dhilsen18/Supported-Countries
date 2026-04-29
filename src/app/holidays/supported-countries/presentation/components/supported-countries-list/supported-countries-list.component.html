@@ -1,0 +1,57 @@
+<section [attr.aria-label]="'SUPPORTED_COUNTRIES.SECTION_ARIA' | translate">
+  @if (isLoading()) {
+    <div class="state-container" role="status" aria-live="polite">
+      <mat-spinner
+        diameter="48"
+        [attr.aria-label]="'SUPPORTED_COUNTRIES.LOADING_STATUS' | translate"
+      ></mat-spinner>
+      <p>{{ 'SUPPORTED_COUNTRIES.LOADING' | translate }}</p>
+    </div>
+  } @else if (hasError()) {
+    <div class="state-container error" role="alert" aria-live="assertive">
+      @if (errorKind() === 'unauthorized') {
+        <p>{{ 'SUPPORTED_COUNTRIES.ERROR_401' | translate }}</p>
+      } @else {
+        <p>{{ 'SUPPORTED_COUNTRIES.ERROR_GENERIC' | translate }}</p>
+      }
+    </div>
+  } @else {
+    <mat-grid-list
+      [cols]="gridColumns()"
+      rowHeight="320px"
+      gutterSize="16px"
+      role="list"
+      [attr.aria-label]="'SUPPORTED_COUNTRIES.GRID_ARIA' | translate"
+    >
+      @for (country of countries(); track country.uuid) {
+        <mat-grid-tile role="listitem">
+          <mat-card class="country-card" [attr.aria-label]="'SUPPORTED_COUNTRIES.CARD_ARIA' | translate">
+            <mat-card-header>
+              <mat-card-title>{{ country.countryName }}</mat-card-title>
+              <mat-card-subtitle>
+                {{ 'SUPPORTED_COUNTRIES.LABEL_ISO' | translate }}: {{ country.iso3166 }}
+              </mat-card-subtitle>
+            </mat-card-header>
+            <mat-card-content>
+              <p>
+                <strong>{{ 'SUPPORTED_COUNTRIES.LABEL_TOTAL_HOLIDAYS' | translate }}:</strong>
+                {{ country.totalHolidays }}
+              </p>
+              <p>
+                <strong>{{ 'SUPPORTED_COUNTRIES.LABEL_SUPPORTED_LANGUAGES' | translate }}:</strong>
+                {{ country.supportedLanguages }}
+              </p>
+              <p>
+                <strong>{{ 'SUPPORTED_COUNTRIES.LABEL_UUID' | translate }}:</strong> {{ country.uuid }}
+              </p>
+              <p>
+                <strong>{{ 'SUPPORTED_COUNTRIES.LABEL_FLAG_UNICODE' | translate }}:</strong>
+                {{ country.flagUnicode }}
+              </p>
+            </mat-card-content>
+          </mat-card>
+        </mat-grid-tile>
+      }
+    </mat-grid-list>
+  }
+</section>

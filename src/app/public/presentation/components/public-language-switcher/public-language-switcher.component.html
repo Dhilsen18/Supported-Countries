@@ -1,0 +1,9 @@
+<mat-button-toggle-group
+  class="lang-toggle"
+  [value]="currentLang()"
+  (change)="onLanguageChange($event)"
+  [attr.aria-label]="'TOOLBAR.LANGUAGE' | translate"
+>
+  <mat-button-toggle value="en" [matTooltip]="'LANGUAGE.EN' | translate">EN</mat-button-toggle>
+  <mat-button-toggle value="es" [matTooltip]="'LANGUAGE.ES' | translate">ES</mat-button-toggle>
+</mat-button-toggle-group>
